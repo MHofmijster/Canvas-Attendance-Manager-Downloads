@@ -10,7 +10,7 @@ See the [latest release](https://github.com/MHofmijster/Canvas-Attendance-Manage
 
 ## Version information
 
-The instructions below describe the v1.1.1 update, approved for release on 7 December 2026. Until the v1.1.1 executable is published, the latest download remains v1.0.2; the language selection, Complete/Incomplete grading and session refresh features require v1.1.1 or later. Check your application title bar for its version.
+The instructions below cover v1.2.0, tested and approved for release on 7 December 2026. Until the new executable is uploaded, the latest public download remains v1.0.2. Language selection, Complete/Incomplete grading and session refresh require v1.1.1 or later; optional final-grade inclusion requires v1.2.0 or later. Check your application title bar for its version.
 
 ## First-time Windows security checks
 
@@ -48,7 +48,13 @@ From v1.1.1, **Verify course** also synchronizes the local session list with Can
 
 Enter a unique session name and duration (default three minutes). In v1.1.1 or later, select **English** or **Dutch (Nederlands)** if the course does not yet have an Attendance Manager assignment group. An existing **Attendance (via AM)** group determines English; **Aanwezigheid (via AM)** determines Dutch. If multiple matching groups exist, resolve the conflict in Canvas and verify or refresh again. The selected language applies to the quiz title prefix, instructions, confirmation question and answers, and classroom QR presentation. The instructor interface and exports remain English; session names entered by the teacher are retained verbatim.
 
-Click **Prepare session**. This creates an unpublished New Quiz, excluded from final grades. In v1.1.1, the quiz uses **Complete/Incomplete** grading, with the underlying one-point attendance confirmation retained, in the appropriate AM assignment group. In v1.0.2, the group is named **Attendance** and grading uses points. To reuse an older group in v1.1.1, you may manually rename it to one of the AM names; otherwise a new group is created. Existing quizzes are not changed. Prepare several sessions in advance if desired. Use the same Windows account/computer to activate and report on them.
+Click **Prepare session**. This creates an unpublished New Quiz, excluded from final grades by default. From v1.1.1, the quiz uses **Complete/Incomplete** grading, with the underlying one-point attendance confirmation retained, in the appropriate AM assignment group. In v1.0.2, the group is named **Attendance** and grading uses points. To reuse an older group in v1.1.1 or later, you may manually rename it to one of the AM names; otherwise a new group is created. Existing quizzes are not changed. Prepare several sessions in advance if desired. Use the same Windows account/computer to activate and report on them.
+
+### Optional: count attendance towards the final grade (v1.2.0 or later)
+
+Before preparing a quiz, tick **Count attendance towards final grade** to include it in Canvas final grade calculations. The checkbox is off at every application startup and retains its state during the current run. Each new quiz records its own setting; changing the checkbox does not modify existing quizzes. The preparation confirmation shows whether the new quiz is included or excluded. Complete/Incomplete grading and the one-point attendance confirmation are unchanged.
+
+The utility does not set assignment group weights or missing-submission policies. Configure those separately in Canvas, and verify how the selected attendance quizzes affect the final grade in a practice course. An unverified check-in is not automatically an absence. If a quiz's final-grade setting is subsequently changed in Canvas, the utility flags the mismatch rather than silently overriding it.
 
 ## 3. Register attendance
 
