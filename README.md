@@ -10,7 +10,7 @@ See the [latest release](https://github.com/MHofmijster/Canvas-Attendance-Manage
 
 ## Version information
 
-The instructions below cover v1.2.0, tested and approved for release on 7 December 2026. Until the new executable is uploaded, the latest public download remains v1.0.2. Language selection, Complete/Incomplete grading and session refresh require v1.1.1 or later; optional final-grade inclusion requires v1.2.0 or later. Check your application title bar for its version.
+Current release: **v1.2.0**. Check your application title bar for its version.
 
 ## First-time Windows security checks
 
@@ -20,10 +20,10 @@ Download only from the designated release page. Scan the file with your security
 Get-FileHash -Algorithm SHA256 -LiteralPath ".\CanvasAttendanceManager.exe"
 ```
 
-For **v1.0.2**, GitHub reports this SHA-256 digest for the release asset:
+For **v1.2.0**, the SHA-256 digest of `CanvasAttendanceManager.exe` is:
 
 ```text
-a447803f6d68dd874983b4b73f8fad8ba6b5c32d2d1d7d40ed1e69988aef95c9
+4444faf1a6582f4b44eaa83907e9008ff064e6bab247c398de7b4e1d16acb5c6
 ```
 
 For future versions, compare against the digest for the matching asset in the latest release, not an older hash. A matching checksum verifies file integrity, not safety.
