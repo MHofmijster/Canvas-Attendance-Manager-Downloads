@@ -8,6 +8,10 @@ An independent, unofficial Windows utility for attendance registration using Can
 
 See the [latest release](https://github.com/MHofmijster/Canvas-Attendance-Manager-Downloads/releases/latest) for the current version. No GitHub account is required. The executable is unsigned.
 
+## Version information
+
+The instructions below describe the v1.1.1 update, approved for release on 7 December 2026. Until the v1.1.1 executable is published, the latest download remains v1.0.2; the language selection, Complete/Incomplete grading and session refresh features require v1.1.1 or later. Check your application title bar for its version.
+
 ## First-time Windows security checks
 
 Download only from the designated release page. Scan the file with your security software and verify its SHA-256 checksum before running it. In PowerShell, from the folder containing the executable:
@@ -38,9 +42,13 @@ Use a personal Canvas API token and appropriate teacher permissions. If availabl
 
 Enter the numeric Course ID from your Canvas course URL (e.g. 12345), click **Verify course**, and check the displayed course name and ID. Changing the ID invalidates verification. Saved preferences and prepared sessions are local to the Windows account/computer.
 
+From v1.1.1, **Verify course** also synchronizes the local session list with Canvas. Use **Refresh sessions** after manually deleting quizzes in Canvas. Sessions missing from both the New Quizzes and assignment listings are removed from the local register for that course only, and their names can be reused. Renamed or inconsistent quizzes are flagged; failed reads retain local records. Refresh does not modify Canvas or import quizzes created outside the local register.
+
 ## 2. Prepare a session
 
-Enter a unique session name and duration (default three minutes), then click **Prepare session**. This creates an unpublished New Quiz in the **Attendance** assignment group, excluded from final grades. Prepare several sessions in advance if desired. Use the same Windows account/computer to activate and report on them.
+Enter a unique session name and duration (default three minutes). In v1.1.1 or later, select **English** or **Dutch (Nederlands)** if the course does not yet have an Attendance Manager assignment group. An existing **Attendance (via AM)** group determines English; **Aanwezigheid (via AM)** determines Dutch. If multiple matching groups exist, resolve the conflict in Canvas and verify or refresh again. The selected language applies to the quiz title prefix, instructions, confirmation question and answers, and classroom QR presentation. The instructor interface and exports remain English; session names entered by the teacher are retained verbatim.
+
+Click **Prepare session**. This creates an unpublished New Quiz, excluded from final grades. In v1.1.1, the quiz uses **Complete/Incomplete** grading, with the underlying one-point attendance confirmation retained, in the appropriate AM assignment group. In v1.0.2, the group is named **Attendance** and grading uses points. To reuse an older group in v1.1.1, you may manually rename it to one of the AM names; otherwise a new group is created. Existing quizzes are not changed. Prepare several sessions in advance if desired. Use the same Windows account/computer to activate and report on them.
 
 ## 3. Register attendance
 
